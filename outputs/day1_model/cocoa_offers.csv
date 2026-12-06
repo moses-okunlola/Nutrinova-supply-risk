@@ -1,0 +1,4 @@
+supplier_id,material_id,contract_id,base_price_eur_per_unit,offered_price_eur_per_unit,assumed_transport_eur_per_unit,assumed_fixed_qualification_eur,assumed_flexibility_pct,assumed_payment_days,base_monthly_capacity,assumed_additional_capacity,status,landed,lead_time_clean,otd_pct_clean,country_risk_1_5,sustainability_score_100,otd_log
+FOU005,MAT05,CTR005,7.5695,7.3424,0.12,5000,10,45,116685,17502.75,Indicative non-binding offer,7.4624,15,96,4,54,0.9090909090909091
+FOU017,MAT05,CTR017,7.879,7.6426,0.12,7000,15,60,43501,6525.15,Indicative non-binding offer,7.7626,16,70,1,77,0.85
+FOU029,MAT05,CTR029,7.7799,7.5465,0.12,3000,5,30,138209,6910.450000000001,Indicative non-binding offer,7.6665,62,83,4,89,0.7142857142857143

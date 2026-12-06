@@ -1,0 +1,3 @@
+event_id,day,material_id,supplier_id,price_shock_pct,capacity_reduction_pct,duration_weeks,comment
+EVT02,2,MAT05,,35,0,12,Simulated cocoa price increase
+EVT03,3,MAT05,FOU005,0,100,8,Simulated shutdown of supplier FOU005

@@ -1,0 +1,3 @@
+year,revenue_eur,material_cost_eur,processing_cost_eur,logistics_cost_eur,industrial_margin_eur,overhead_eur,sales_marketing_eur,ebitda_eur,depreciation_eur,operating_profit_eur,finance_costs_eur,profit_before_tax_eur,tax_eur,net_profit_eur,ebitda_margin_pct,net_margin_pct,status
+2025,14324169.92,2342572.68,5271507.21,716208.51,5993881.52,1145933.59,572966.80,4274981.13,286483.40,3988497.73,114593.36,3873904.37,968476.09,2905428.28,29.84,20.28,2025 actual (simulation)
+2026,15052783.13,2614056.07,5544741.37,752639.16,6141346.53,1204222.65,602111.33,4335012.55,301055.66,4033956.89,120422.27,3913534.62,978383.66,2935150.96,28.80,19.50,"2026 estimated, November–December forecast"

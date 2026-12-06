@@ -1,0 +1,7 @@
+product_id,product,segment,processing_cost_eur_per_unit,selling_price_eur_per_unit
+PR01,Plain yogurt,Chilled,0.42,1.12
+PR02,Fruit yogurt,Chilled,0.58,1.55
+PR03,Chocolate dessert,Chilled,0.73,1.95
+PR04,Protein drink,Beverage,0.91,2.45
+PR05,Coffee dessert,Chilled,0.68,1.85
+PR06,Plant-based alternative,Plant-based,0.79,2.25

@@ -1,0 +1,35 @@
+spot 8.2415 cover months (inventory scale) 1.75
+  supplier_id contract_id pricing_type  contract_price    end_date  purchase_share_2026  indexed_share_assumed
+0      FOU005      CTR005        Mixed           7.570  2027-12-28                0.383                    0.5
+1      FOU017      CTR017        Mixed           7.879  2027-07-28                0.324                    0.5
+2      FOU029      CTR029        Fixed           7.780  2027-01-28                0.293                    0.0
+          purchase_cost  extra_vs_S0  exposed_kg   req_kg
+scenario                                                 
+S0             220201.0          0.0     18541.0  27309.0
+S1             273683.0      53482.0     18541.0  27309.0
+S2             237989.0      17789.0      5904.0  27309.0
+scenario   S0      S1      S2
+month                        
+2027-01   0.0  2561.0  2561.0
+2027-02   0.0  5079.0   -97.0
+2027-03   0.0  5329.0   -15.0
+2027-04   0.0  4336.0    58.0
+2027-05   0.0  5204.0  2274.0
+2027-06   0.0  4527.0  1978.0
+2027-07   0.0  3149.0  1376.0
+2027-08   0.0  4233.0  1754.0
+2027-09   0.0  5076.0  2104.0
+2027-10   0.0  4020.0  1666.0
+2027-11   0.0  5247.0  2174.0
+2027-12   0.0  4720.0  1956.0
+exposed share S1 Jan [0.353]
+['month', 'product_id', 'market', 'unit_volume', 'revenue_eur', 'material_cost_eur', 'processing_cost_eur', 'logistics_cost_eur', 'contribution_margin_eur', 'status']
+PR03 2026 rev 2958516.5999999996
+case                              supplier_id
+After shock (+35% spot)           FOU005         9.07
+                                  FOU017         9.55
+                                  FOU029         8.79
+Before shock (indicative offers)  FOU005         7.78
+                                  FOU017         8.21
+                                  FOU029         8.14
+Name: eur_per_kg, dtype: float64

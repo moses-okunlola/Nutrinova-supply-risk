@@ -1,0 +1,13 @@
+material_id,material,unit,reference_price_eur,category
+MAT01,Raw milk,L,0.47,Dairy
+MAT02,Milk powder,kg,3.3,Dairy
+MAT03,Butter,kg,5.5,Dairy
+MAT04,Sugar,kg,0.76,Ingredient
+MAT05,Cocoa,kg,7.4,Ingredient
+MAT06,Coffee,kg,6.9,Ingredient
+MAT07,Prepared fruit,kg,2.7,Ingredient
+MAT08,Plant proteins,kg,4.8,Ingredient
+MAT09,PET cup,unité,0.09,Packaging
+MAT10,Cardboard,unité,0.22,Packaging
+MAT11,Plastic film,kg,2.4,Packaging
+MAT12,Aluminium lid foil,kg,3.1,Packaging

@@ -1,0 +1,4 @@
+supplier_id,contract_id,pricing_type,contract_price,end_date,purchase_share_2026,indexed_share_assumed
+FOU005,CTR005,Mixed,7.5695,2027-12-28,0.3828,0.5
+FOU017,CTR017,Mixed,7.879,2027-07-28,0.3237,0.5
+FOU029,CTR029,Fixed,7.7799,2027-01-28,0.2935,0.0

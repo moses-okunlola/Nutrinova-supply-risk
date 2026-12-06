@@ -1,0 +1,13 @@
+code,scenario,case,ebitda_2027,cum_2027_2032
+A,A. Status quo,Central,4258810,26539731
+A,A. Status quo,High,3784620,23292445
+A,A. Status quo,Low,4474914,28018360
+B,B. Priority supply security,Central,4106001,26360843
+B,B. Priority supply security,High,3959847,23360565
+B,B. Priority supply security,Low,4172609,27726866
+C,C. Economic optimisation,Central,4308913,26898565
+C,C. Economic optimisation,High,3851546,23766552
+C,C. Economic optimisation,Low,4517603,28326448
+R,Recommended. Targeted security,Central,4239665,26913692
+R,Recommended. Targeted security,High,3904012,23797896
+R,Recommended. Targeted security,Low,4399289,28338287

@@ -1,0 +1,6 @@
+risk,mat,p,weeks,prods,loss_unmitigated,expected_loss
+Cocoa supplier failure (Day-3 type),MAT05,0.2,8,PR03,178464.73,35692.95
+"Raw milk shortage (stock negative, 1 country)",MAT01,0.2,3,"PR01, PR02, PR03, PR05",198615.42,39723.08
+Plant protein disruption (62-day lead time),MAT08,0.15,4,"PR04, PR06",207590.72,31138.61
+"PET cup disruption (all products, Morocco)",MAT09,0.1,2,"PR01, PR02, PR03, PR04, PR05, PR06",236205.64,23620.56
+Milk powder shortage (stock below safety),MAT02,0.15,3,PR04,83575.21,12536.28

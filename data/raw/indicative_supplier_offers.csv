@@ -1,0 +1,13 @@
+supplier_id,material_id,contract_id,base_price_eur_per_unit,offered_price_eur_per_unit,assumed_transport_eur_per_unit,assumed_fixed_qualification_eur,assumed_flexibility_pct,assumed_payment_days,base_monthly_capacity,assumed_additional_capacity,status
+FOU002,MAT02,CTR002,3.1129,2.9884,0.12,3000,5,30,124215,6210.75,Indicative non-binding offer
+FOU005,MAT05,CTR005,7.5695,7.3424,0.12,5000,10,45,116685,17502.75,Indicative non-binding offer
+FOU006,MAT06,CTR006,6.9168,6.7785,0.12,7000,15,60,49868,7480.2,Indicative non-binding offer
+FOU009,MAT09,CTR009,0.0859,0.085,0.008,3000,5,30,66131,3306.55,Indicative non-binding offer
+FOU014,MAT02,CTR014,3.0409,2.9193,0.12,5000,10,45,20105,3015.75,Indicative non-binding offer
+FOU017,MAT05,CTR017,7.879,7.6426,0.12,7000,15,60,43501,6525.15,Indicative non-binding offer
+FOU018,MAT06,CTR018,7.1896,7.0458,0.12,3000,5,30,116895,5844.75,Indicative non-binding offer
+FOU021,MAT09,CTR021,0.0875,0.0866,0.008,5000,10,45,57689,8653.35,Indicative non-binding offer
+FOU026,MAT02,CTR026,2.9754,2.8564,0.12,7000,15,60,79491,11923.65,Indicative non-binding offer
+FOU029,MAT05,CTR029,7.7799,7.5465,0.12,3000,5,30,138209,6910.450000000001,Indicative non-binding offer
+FOU030,MAT06,CTR030,7.6202,7.4678,0.12,5000,10,45,19049,2857.35,Indicative non-binding offer
+FOU033,MAT09,CTR033,0.0897,0.0888,0.008,7000,15,60,48416,7262.4,Indicative non-binding offer

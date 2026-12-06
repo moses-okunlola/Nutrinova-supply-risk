@@ -1,0 +1,37 @@
+case,supplier_id,component,eur_per_kg
+Before shock (indicative offers),FOU005,Purchase price,7.3424
+Before shock (indicative offers),FOU005,Transport,0.12
+Before shock (indicative offers),FOU005,Late-delivery cost,0.0334
+Before shock (indicative offers),FOU005,Lead-time stock holding,0.0551
+Before shock (indicative offers),FOU005,Contract set-up,0.3051
+Before shock (indicative offers),FOU005,Payment-terms credit,-0.0724
+Before shock (indicative offers),FOU017,Purchase price,7.6426
+Before shock (indicative offers),FOU017,Transport,0.12
+Before shock (indicative offers),FOU017,Late-delivery cost,0.0573
+Before shock (indicative offers),FOU017,Lead-time stock holding,0.0611
+Before shock (indicative offers),FOU017,Contract set-up,0.4272
+Before shock (indicative offers),FOU017,Payment-terms credit,-0.1005
+Before shock (indicative offers),FOU029,Purchase price,7.5465
+Before shock (indicative offers),FOU029,Transport,0.12
+Before shock (indicative offers),FOU029,Late-delivery cost,0.1078
+Before shock (indicative offers),FOU029,Lead-time stock holding,0.2339
+Before shock (indicative offers),FOU029,Contract set-up,0.1831
+Before shock (indicative offers),FOU029,Payment-terms credit,-0.0496
+After shock (+35% spot),FOU005,Purchase price,8.6273
+After shock (+35% spot),FOU005,Transport,0.12
+After shock (+35% spot),FOU005,Late-delivery cost,0.0392
+After shock (+35% spot),FOU005,Lead-time stock holding,0.0647
+After shock (+35% spot),FOU005,Contract set-up,0.3051
+After shock (+35% spot),FOU005,Payment-terms credit,-0.0851
+After shock (+35% spot),FOU017,Purchase price,8.9801
+After shock (+35% spot),FOU017,Transport,0.12
+After shock (+35% spot),FOU017,Late-delivery cost,0.0674
+After shock (+35% spot),FOU017,Lead-time stock holding,0.0718
+After shock (+35% spot),FOU017,Contract set-up,0.4272
+After shock (+35% spot),FOU017,Payment-terms credit,-0.1181
+After shock (+35% spot),FOU029,Purchase price,8.1689
+After shock (+35% spot),FOU029,Transport,0.12
+After shock (+35% spot),FOU029,Late-delivery cost,0.1167
+After shock (+35% spot),FOU029,Lead-time stock holding,0.2532
+After shock (+35% spot),FOU029,Contract set-up,0.1831
+After shock (+35% spot),FOU029,Payment-terms credit,-0.0537

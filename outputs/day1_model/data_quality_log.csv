@@ -1,0 +1,21 @@
+file,record,field,issue,cleaning_rule,impact
+monthly_market_prices,2025-01 MAT01,price_eur_per_unit,490.0 (EUR per 1000 L),divide by 1000 -> 0.490 EUR/L,High: inflates Jan-2025 milk cost x1000 if left
+purchases,ACH00007,all,exact duplicate row,drop duplicate,Low
+purchases,ACH00002,supplier_id,FOU999 not in supplier master,exclude from supplier KPIs,Low (EUR 5148)
+purchases,ACH00003,unit_price_eur,negative price -0.0969,sign error -> absolute value (amount is positive),Low
+purchases,ACH00005,quantity,quantity = 0 with positive amount,quantity = amount / unit price,Low
+purchases,ACH00001,amount_eur,amount 124527.7 != qty x price 12452.77,amount = qty x price (x10 keying error),Medium (EUR 112k overstatement)
+purchases,ACH00006,order_date,2028-02-12 outside 2025-2026 scope,exclude,Low
+purchases,26 orders,status,dated after 28-Nov-2026 but status Delivered,keep as planned orders; exclude from OTD,Medium
+purchases,ACH00004,delay_days,negative delay -17,treated as early = on time,Low
+suppliers,FOU001,otd_pct,134% > 100%,cap at 100 and cross-check with order log OTD,Medium
+suppliers,FOU002,lead_time_days,-51 days,sign error -> absolute value,Medium
+suppliers,all materials,dependency_pct,"shares per material sum to 53-102%, not 100%",normalise to 100% within material for share; raw value kept,Medium
+suppliers,all materials,country,the 3 suppliers of each material are all in the same country,kept; treated as 100% country concentration,High (structural risk)
+contracts,CTR001,contract_price_eur,44.89 for raw milk (EUR per 100 L),divide by 100 -> 0.4489 EUR/L,High
+contracts,CTR002,end_date,end 2025-02-28 before start 2026-04-01,assume year typo -> 2027-02-28 (to confirm with Legal),High: expires in <90 days
+inventory,MAT01,available_stock,negative stock -62070,treated as 0 available + backlog (stock-out),High: raw milk is a strategic input
+materials/inventory/purchases/contracts,scale,units,volumes on 4 different scales (BOM need vs inventory consumption vs order log vs capacity),each file used only in its own lens; P&L impacts always on BOM volumes,High (flagged as data gap)
+materials,"MAT03, MAT11",bill_of_materials,Butter and Plastic film are bought and stocked but in no BOM,excluded from P&L; kept in procurement,Medium
+materials,"MAT09, MAT10",unit,unit written 'unite' (French),read as pieces,Low
+income statement (PDF brief),Manufacturing margin,value,brief shows 6.415 / 6.625 EURm; CSV and recalculation give 5.994 / 6.141,use CSV (EBITDA ties out either way),Medium
